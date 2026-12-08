@@ -1,0 +1,13 @@
+.venv/
+build/
+evidence/
+__pycache__/
+*.pyc
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.log
+*.pcap
+*.zip
+*:Zone.Identifier
